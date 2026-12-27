@@ -1,0 +1,83 @@
+<!-- bunny_09 だいはなうさぎ -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="58" fill="#FFC2DA" opacity="0.2"/>
+  <circle cx="60" cy="60" r="42" fill="#FFF3B3" opacity="0.14"/><circle cx="60.0" cy="25.6" r="17.7" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="87.1" cy="45.3" r="17.7" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="76.8" cy="77.1" r="17.7" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="43.2" cy="77.1" r="17.7" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="32.9" cy="45.3" r="17.7" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="60.0" cy="54.1" r="14.2" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/><path d="M79.0 82.0 Q76.0 69.0 79.0 56.0" fill="none" stroke="#7FB877" stroke-width="2" stroke-linecap="round"/>
+  <path d="M79.0 69.0 q-6 -1 -7 -5 q5 -1 7 5 Z" fill="#A7D8A0" stroke="#6FB36A" stroke-width="0.8"/>
+  <circle cx="79.0" cy="50.0" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="82.8" cy="52.7" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="81.3" cy="57.2" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="76.6" cy="57.2" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="75.2" cy="52.7" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="79.0" cy="54.0" r="2.0" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/>
+  <circle cx="43.2" cy="85.9" r="4.7" fill="#FFF4F7" stroke="#5c4b43" stroke-width="1.6"/>
+  <ellipse cx="60" cy="78.0" rx="18.2" ry="19.8" fill="#FFFFFF" stroke="#5c4b43" stroke-width="2"/>
+  <ellipse cx="60" cy="80.4" rx="9.1" ry="10.9" fill="#FFF4F7" opacity="0.9"/>
+  <ellipse cx="50.9" cy="94.2" rx="6.5" ry="4.6" fill="#FFFFFF" stroke="#5c4b43" stroke-width="1.6"/>
+  <ellipse cx="69.1" cy="94.2" rx="6.5" ry="4.6" fill="#FFFFFF" stroke="#5c4b43" stroke-width="1.6"/>
+  <ellipse cx="50.9" cy="94.2" rx="2.3" ry="1.7" fill="#FFC2DA" opacity="0.7"/>
+  <ellipse cx="69.1" cy="94.2" rx="2.3" ry="1.7" fill="#FFC2DA" opacity="0.7"/>
+  <circle cx="60" cy="57.9" r="19.0" fill="#FFFFFF" stroke="#5c4b43" stroke-width="2"/>
+  <ellipse cx="52.0" cy="34.4" rx="6.1" ry="14.3" fill="#FFFFFF" stroke="#5c4b43" stroke-width="1.8" transform="rotate(-12 52.0 34.4)"/>
+  <ellipse cx="52.0" cy="34.4" rx="2.7" ry="9.9" fill="#FFD9EC" transform="rotate(-12 52.0 34.4)"/>
+  <ellipse cx="68.0" cy="34.4" rx="6.1" ry="14.3" fill="#FFFFFF" stroke="#5c4b43" stroke-width="1.8" transform="rotate(12 68.0 34.4)"/>
+  <ellipse cx="68.0" cy="34.4" rx="2.7" ry="9.9" fill="#FFD9EC" transform="rotate(12 68.0 34.4)"/>
+  <ellipse cx="52.0" cy="58.6" rx="3.8" ry="4.9" fill="#7A5A9E" stroke="#5c4b43" stroke-width="0.5"/>
+  <circle cx="53.3" cy="56.9" r="1.4" fill="#fff"/>
+  <circle cx="50.5" cy="60.5" r="0.8" fill="#fff"/>
+  <ellipse cx="68.0" cy="58.6" rx="3.8" ry="4.9" fill="#7A5A9E" stroke="#5c4b43" stroke-width="0.5"/>
+  <circle cx="69.3" cy="56.9" r="1.4" fill="#fff"/>
+  <circle cx="66.5" cy="60.5" r="0.8" fill="#fff"/>
+  <path d="M58.0 67.4 L62.0 67.4 L60.0 69.4 Z" fill="#FF9FC4" stroke="#E86FA0" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M60.0 69.4 L60.0 70.8 M60.0 70.8 q-2.4 2.3 -4.2 0 M60.0 70.8 q2.4 2.3 4.2 0" fill="none" stroke="#5c4b43" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="46.3" cy="67.4" r="3.4" fill="#FF9FBE" opacity="0.5"/>
+  <circle cx="73.7" cy="67.4" r="3.4" fill="#FF9FBE" opacity="0.5"/>
+  <circle cx="41.2" cy="48.3" r="2.0" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="44.3" cy="50.5" r="2.0" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="43.1" cy="54.1" r="2.0" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="39.3" cy="54.1" r="2.0" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="38.2" cy="50.5" r="2.0" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="41.2" cy="51.5" r="1.6" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/>
+  <circle cx="47.6" cy="37.4" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="51.5" cy="40.2" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="50.0" cy="44.6" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="45.3" cy="44.6" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="43.8" cy="40.2" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="47.6" cy="41.4" r="2.0" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/>
+  <circle cx="60.0" cy="32.4" r="2.9" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="64.4" cy="35.5" r="2.9" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="62.7" cy="40.7" r="2.9" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="57.3" cy="40.7" r="2.9" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="55.6" cy="35.5" r="2.9" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="60.0" cy="37.0" r="2.3" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/>
+  <circle cx="72.4" cy="37.4" r="2.5" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="76.2" cy="40.2" r="2.5" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="74.7" cy="44.6" r="2.5" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="70.0" cy="44.6" r="2.5" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="68.5" cy="40.2" r="2.5" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="72.4" cy="41.4" r="2.0" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/>
+  <circle cx="78.8" cy="48.3" r="2.0" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="81.8" cy="50.5" r="2.0" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="80.7" cy="54.1" r="2.0" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="76.9" cy="54.1" r="2.0" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="75.7" cy="50.5" r="2.0" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="78.8" cy="51.5" r="1.6" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/><circle cx="50.0" cy="27.9" r="2.1" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="53.3" cy="30.2" r="2.1" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="52.0" cy="34.0" r="2.1" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="48.0" cy="34.0" r="2.1" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="46.8" cy="30.2" r="2.1" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="50.0" cy="31.3" r="1.7" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/><circle cx="60.0" cy="78.3" r="3.5" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="65.3" cy="82.2" r="3.5" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="63.3" cy="88.4" r="3.5" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="56.7" cy="88.4" r="3.5" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="54.7" cy="82.2" r="3.5" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="60.0" cy="83.9" r="2.8" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/><ellipse cx="20.0" cy="58.0" rx="5.0" ry="2.8" fill="#FFC2DA" opacity="0.9" transform="rotate(20 20.0 58.0)"/>
+  <ellipse cx="102.0" cy="56.0" rx="4.4" ry="2.4" fill="#E0D0F5" opacity="0.9" transform="rotate(34 102.0 56.0)"/>
+  <ellipse cx="26.0" cy="90.0" rx="4.0" ry="2.2" fill="#FFF3B3" opacity="0.9" transform="rotate(-18 26.0 90.0)"/>
+  <path d="M60.0 5.0 L61.0 7.0 L63.0 8.0 L61.0 9.0 L60.0 11.0 L59.0 9.0 L57.0 8.0 L59.0 7.0 Z" fill="#FFF3B3"/>
+  <path d="M98.0 87.6 L98.8 89.2 L100.4 90.0 L98.8 90.8 L98.0 92.4 L97.2 90.8 L95.6 90.0 L97.2 89.2 Z" fill="#E0D0F5"/>
+</svg>

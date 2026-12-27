@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">
+  <!-- バグマクロの空間 — void of corrupted data / ultimate darkness -->
+  <rect width="480" height="270" fill="#000008"/>
+
+  <!-- Void energy core (background) -->
+  <ellipse cx="240" cy="100" rx="220" ry="110" fill="#080012" opacity="0.9"/>
+  <ellipse cx="240" cy="95"  rx="160" ry="80"  fill="#0A0018" opacity="0.8"/>
+  <ellipse cx="240" cy="90"  rx="110" ry="56"  fill="#0C001E" opacity="0.7"/>
+  <ellipse cx="240" cy="88"  rx="70"  ry="38"  fill="#120028" opacity="0.6"/>
+  <ellipse cx="240" cy="86"  rx="40"  ry="24"  fill="#180030" opacity="0.5"/>
+
+  <!-- Corrupted data rain (vertical glitch lines) -->
+  <line x1="30"  y1="0" x2="25"  y2="270" stroke="#4400AA" stroke-width="1" opacity="0.15"/>
+  <line x1="75"  y1="0" x2="70"  y2="270" stroke="#6600CC" stroke-width="1" opacity="0.12"/>
+  <line x1="120" y1="0" x2="125" y2="270" stroke="#8800EE" stroke-width="1" opacity="0.10"/>
+  <line x1="165" y1="0" x2="160" y2="270" stroke="#4400AA" stroke-width="1" opacity="0.15"/>
+  <line x1="210" y1="0" x2="215" y2="270" stroke="#6600CC" stroke-width="1.5" opacity="0.18"/>
+  <line x1="240" y1="0" x2="240" y2="270" stroke="#8800FF" stroke-width="2" opacity="0.25"/>
+  <line x1="270" y1="0" x2="265" y2="270" stroke="#6600CC" stroke-width="1.5" opacity="0.18"/>
+  <line x1="315" y1="0" x2="320" y2="270" stroke="#4400AA" stroke-width="1" opacity="0.15"/>
+  <line x1="360" y1="0" x2="355" y2="270" stroke="#8800EE" stroke-width="1" opacity="0.10"/>
+  <line x1="405" y1="0" x2="410" y2="270" stroke="#6600CC" stroke-width="1" opacity="0.12"/>
+  <line x1="450" y1="0" x2="455" y2="270" stroke="#4400AA" stroke-width="1" opacity="0.15"/>
+
+  <!-- Glitch blocks (corrupted data squares) -->
+  <rect x="40"  y="30"  width="18" height="8"  fill="#FF0088" opacity="0.4"/>
+  <rect x="42"  y="32"  width="14" height="4"  fill="#FF44AA" opacity="0.5"/>
+  <rect x="82"  y="58"  width="22" height="6"  fill="#FF0044" opacity="0.35"/>
+  <rect x="380" y="25"  width="16" height="9"  fill="#FF0088" opacity="0.4"/>
+  <rect x="415" y="52"  width="20" height="7"  fill="#FF0044" opacity="0.35"/>
+  <rect x="135" y="42"  width="12" height="5"  fill="#AA00FF" opacity="0.5"/>
+  <rect x="340" y="45"  width="14" height="6"  fill="#AA00FF" opacity="0.5"/>
+  <rect x="165" y="72"  width="10" height="4"  fill="#FF2288" opacity="0.3"/>
+  <rect x="305" y="68"  width="10" height="4"  fill="#FF2288" opacity="0.3"/>
+  <!-- Larger glitch blocks -->
+  <rect x="55"  y="120" width="30" height="12" fill="#6600AA" opacity="0.35"/>
+  <rect x="58"  y="122" width="24" height="8"  fill="#8800CC" opacity="0.4"/>
+  <rect x="395" y="115" width="30" height="12" fill="#6600AA" opacity="0.35"/>
+  <rect x="398" y="117" width="24" height="8"  fill="#8800CC" opacity="0.4"/>
+
+  <!-- Bug character corruptions (scattered) -->
+  <text x="35"  y="95"  font-family="monospace" font-size="14" fill="#FF0044" opacity="0.6" transform="rotate(-8,35,95)">あ</text>
+  <text x="420" y="88"  font-family="monospace" font-size="12" fill="#FF0088" opacity="0.5" transform="rotate(12,420,88)">■</text>
+  <text x="70"  y="145" font-family="monospace" font-size="10" fill="#AA00FF" opacity="0.5" transform="rotate(5,70,145)">？</text>
+  <text x="400" y="140" font-family="monospace" font-size="10" fill="#AA00FF" opacity="0.5" transform="rotate(-7,400,140)">！</text>
+  <text x="130" y="110" font-family="monospace" font-size="8"  fill="#FF2255" opacity="0.4" transform="rotate(-15,130,110)">▲</text>
+  <text x="348" y="108" font-family="monospace" font-size="8"  fill="#FF2255" opacity="0.4" transform="rotate(10,348,108)">□</text>
+  <text x="180" y="80"  font-family="monospace" font-size="10" fill="#CC00FF" opacity="0.4" transform="rotate(20,180,80)">×</text>
+  <text x="295" y="75"  font-family="monospace" font-size="10" fill="#CC00FF" opacity="0.4" transform="rotate(-14,295,75)">▼</text>
+
+  <!-- Central void portal (the boss gate) -->
+  <!-- Outer rings -->
+  <circle cx="240" cy="92" r="78" fill="none" stroke="#8800AA" stroke-width="2" opacity="0.3"/>
+  <circle cx="240" cy="92" r="64" fill="none" stroke="#AA00CC" stroke-width="2" opacity="0.35"/>
+  <circle cx="240" cy="92" r="50" fill="none" stroke="#CC00EE" stroke-width="2" opacity="0.4"/>
+  <circle cx="240" cy="92" r="38" fill="none" stroke="#EE00FF" stroke-width="2" opacity="0.45"/>
+  <circle cx="240" cy="92" r="26" fill="#0A0018" stroke="#FF22FF" stroke-width="2" opacity="0.7"/>
+  <circle cx="240" cy="92" r="16" fill="#120028" stroke="#FF44FF" stroke-width="1.5"/>
+  <circle cx="240" cy="92" r="8"  fill="#1A0038" stroke="#FF66FF" stroke-width="1.5"/>
+  <!-- Core singularity -->
+  <circle cx="240" cy="92" r="4"  fill="#FF00FF"/>
+  <circle cx="239" cy="91" r="1.5" fill="#FFFFFF" opacity="0.9"/>
+  <!-- Portal energy spikes (8 directions) -->
+  <line x1="240" y1="14"  x2="240" y2="34"  stroke="#AA00CC" stroke-width="2" opacity="0.6"/>
+  <line x1="240" y1="150" x2="240" y2="170" stroke="#AA00CC" stroke-width="2" opacity="0.6"/>
+  <line x1="162" y1="92"  x2="182" y2="92"  stroke="#AA00CC" stroke-width="2" opacity="0.6"/>
+  <line x1="298" y1="92"  x2="318" y2="92"  stroke="#AA00CC" stroke-width="2" opacity="0.6"/>
+  <line x1="185" y1="37"  x2="200" y2="52"  stroke="#8800AA" stroke-width="1.5" opacity="0.5"/>
+  <line x1="280" y1="37"  x2="295" y2="52"  stroke="#8800AA" stroke-width="1.5" opacity="0.5"/>
+  <line x1="185" y1="147" x2="200" y2="132" stroke="#8800AA" stroke-width="1.5" opacity="0.5"/>
+  <line x1="280" y1="147" x2="295" y2="132" stroke="#8800AA" stroke-width="1.5" opacity="0.5"/>
+  <!-- Portal outer glow -->
+  <circle cx="240" cy="92" r="90" fill="none" stroke="#6600AA" stroke-width="8" opacity="0.06"/>
+  <circle cx="240" cy="92" r="108" fill="none" stroke="#4400AA" stroke-width="6" opacity="0.04"/>
+
+  <!-- Floor (void plane) -->
+  <rect x="0" y="248" width="480" height="22" fill="#04000C"/>
+  <!-- Floor glow from portal -->
+  <ellipse cx="240" cy="258" rx="160" ry="12" fill="#6600AA" opacity="0.12"/>
+  <ellipse cx="240" cy="258" rx="100" ry="7"  fill="#8800CC" opacity="0.08"/>
+  <!-- Floor glitch lines -->
+  <line x1="0"   y1="252" x2="480" y2="252" stroke="#4400AA" stroke-width="1" opacity="0.3"/>
+  <line x1="0"   y1="258" x2="480" y2="258" stroke="#6600CC" stroke-width="1" opacity="0.25"/>
+  <!-- Floor corner glitch blocks -->
+  <rect x="0"   y="248" width="40" height="5" fill="#FF0044" opacity="0.15"/>
+  <rect x="440" y="248" width="40" height="5" fill="#FF0044" opacity="0.15"/>
+</svg>

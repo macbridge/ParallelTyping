@@ -1,0 +1,40 @@
+<!-- unicorn_06 スタッズユニコ -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs><linearGradient id="uhorn" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFF6C8"/><stop offset="1" stop-color="#F2C84B"/></linearGradient></defs>
+  <circle cx="60" cy="62" r="46" fill="#9460C2" opacity="0.14"/>
+  <path d="M50.8 33.3 Q30.5 42.6 40.8 57.4 Q33.8 70.3 50.8 74.0 Q54.5 57.4 48.9 46.3 Z" fill="#9460C2" stroke="#5c4b43" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M73.0 76.0 q16 6 14 -10 q-1 -6 -5 -8 q4 8 -2 12 q-4 3 -10 1 Z" fill="#9460C2" stroke="#5c4b43" stroke-width="1.5" stroke-linejoin="round"/>
+  <ellipse cx="60" cy="70.0" rx="17.4" ry="17.8" fill="#FFFFFF" stroke="#5c4b43" stroke-width="2"/>
+  <ellipse cx="60" cy="71.0" rx="8.7" ry="10.3" fill="#FFF4EE" opacity="0.85"/>
+  <ellipse cx="51.3" cy="87.0" rx="5.5" ry="4.1" fill="#6E5A82" stroke="#4A3B5C" stroke-width="1.6"/><ellipse cx="68.7" cy="87.0" rx="5.5" ry="4.1" fill="#6E5A82" stroke="#4A3B5C" stroke-width="1.6"/>
+  <path d="M47.0 53.0 Q60 59.0 73.0 53.0" fill="none" stroke="#3A3550" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="49.6" cy="56.0" r="1.7" fill="#E8E0F0" stroke="#9C8FB5" stroke-width="0.8"/>
+  <circle cx="54.8" cy="57.0" r="1.7" fill="#E8E0F0" stroke="#9C8FB5" stroke-width="0.8"/>
+  <circle cx="60.0" cy="56.0" r="1.7" fill="#E8E0F0" stroke="#9C8FB5" stroke-width="0.8"/>
+  <circle cx="65.2" cy="57.0" r="1.7" fill="#E8E0F0" stroke="#9C8FB5" stroke-width="0.8"/>
+  <circle cx="70.4" cy="56.0" r="1.7" fill="#E8E0F0" stroke="#9C8FB5" stroke-width="0.8"/>
+  <path d="M43.0 50.0 C43.0 28.9 77.0 28.9 77.0 50.0 C77.0 61.5 71.3 61.2 66.3 69.2 Q60 74.2 53.7 69.2 C48.7 61.2 43.0 61.5 43.0 50.0 Z" fill="#FFFFFF" stroke="#5c4b43" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="57.0" cy="61.2" rx="1.2" ry="1.7" fill="#5c4b43"/>
+  <ellipse cx="63.0" cy="61.2" rx="1.2" ry="1.7" fill="#5c4b43"/>
+  <path d="M60.0 63.6 L60.0 66.2 M57.0 67.2 Q60.0 69.2 63.0 67.2" fill="none" stroke="#5c4b43" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="48.9" cy="57.4" r="2.6" fill="#FF9FBE" opacity="0.5"/>
+  <circle cx="71.1" cy="57.4" r="2.6" fill="#FF9FBE" opacity="0.5"/>
+  <path d="M47.8 35.2 L48.9 27.4 L54.5 33.0 Z" fill="#FFFFFF" stroke="#5c4b43" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M49.6 32.2 L49.8 32.4 L52.6 33.0 Z" fill="#FF9FBE" opacity="0.5"/>
+  <path d="M72.2 35.2 L71.1 27.4 L65.5 33.0 Z" fill="#FFFFFF" stroke="#5c4b43" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M70.4 32.2 L70.2 32.4 L67.4 33.0 Z" fill="#FF9FBE" opacity="0.5"/>
+  <path d="M43.0 42.2 Q49.8 25.0 57.2 21.8 Q60.4 19.8 63.3 27.7 Q67.8 23.8 71.5 30.9 Q77.6 34.3 77.0 41.2 Q60 46.7 43.0 42.2 Z" fill="#9460C2" stroke="#5c4b43" stroke-width="1.6" stroke-linejoin="round"/><path d="M56.3 40.2 Q58.1 27.0 60.9 28.3" fill="none" stroke="#5c4b43" stroke-width="1" opacity="0.35"/>
+  <path d="M55.6 36.7 Q58.0 26.7 60.0 16.7 Q62.0 26.7 64.4 36.7 Z" fill="url(#uhorn)" stroke="#F2C84B" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M56.1 34.2 Q60.0 32.0 63.9 35.8" fill="none" stroke="#F2C84B" stroke-width="1.1" opacity="0.75"/>
+  <path d="M57.1 29.2 Q60.0 27.0 62.9 30.8" fill="none" stroke="#F2C84B" stroke-width="1.1" opacity="0.75"/>
+  <path d="M58.1 24.2 Q60.0 22.0 61.9 25.8" fill="none" stroke="#F2C84B" stroke-width="1.1" opacity="0.75"/>
+  <path d="M59.1 19.2 Q60.0 17.0 60.9 20.8" fill="none" stroke="#F2C84B" stroke-width="1.1" opacity="0.75"/>
+  <ellipse cx="53.8" cy="49.1" rx="4.4" ry="4.3" fill="#3A3550" stroke="#2A2740" stroke-width="1.4"/>
+  <ellipse cx="52.4" cy="47.9" rx="1.2" ry="1.4" fill="#fff" opacity="0.55"/>
+  <ellipse cx="66.2" cy="49.1" rx="4.4" ry="4.3" fill="#3A3550" stroke="#2A2740" stroke-width="1.4"/>
+  <ellipse cx="64.8" cy="47.9" rx="1.2" ry="1.4" fill="#fff" opacity="0.55"/>
+  <line x1="57.3" y1="49.1" x2="62.7" y2="49.1" stroke="#2A2740" stroke-width="1.8"/>
+  <path d="M77.575 52.9 L78.3 54.8 L80.175 55.3 L78.7 56.3 L79.1 58.15 L77.575 57.0 L76.0 58.15 L76.4 56.3 L74.97500000000001 55.3 L76.8 54.8 Z" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M20 46.8 L21.0 49.0 L23.2 50 L21.0 51.0 L20 53.2 L19.0 51.0 L16.8 50 L19.0 49.0 Z" fill="#FFF3B3"/>
+  <path d="M100 49.4 L100.8 51.2 L102.6 52 L100.8 52.8 L100 54.6 L99.2 52.8 L97.4 52 L99.2 51.2 Z" fill="#9460C2"/>
+</svg>

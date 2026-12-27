@@ -1,0 +1,36 @@
+<!-- kitten_06 すずなりねこ -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <circle cx="60" cy="62" r="48" fill="#FFC2DA" opacity="0.13"/>
+  <path d="M73.9 75.7 q19.8 2.5 12.9 -17.3 q-1 -5 -5 -6.5" fill="none" stroke="#FBE7C2" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="81.8" cy="51.9" r="5.6" fill="#FFF6E6" stroke="#5c4b43" stroke-width="1.4"/>
+  <path d="M51.4 54.2 C41.2 58.4 41.2 76.5 44.6 84.8 Q60.0 91.7 75.4 84.8 C78.8 76.5 78.8 58.4 68.6 54.2 Z" fill="#FBE7C2" stroke="#5c4b43" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="60" cy="72.0" rx="8.7" ry="9.2" fill="#FFF6E6" opacity="0.85"/>
+  <ellipse cx="52.1" cy="83.5" rx="5.3" ry="4.0" fill="#FBE7C2" stroke="#5c4b43" stroke-width="1.6"/>
+  <ellipse cx="67.9" cy="83.5" rx="5.3" ry="4.0" fill="#FBE7C2" stroke="#5c4b43" stroke-width="1.6"/>
+  <path d="M52.1 82.1 l0 3 M67.9 82.1 l0 3" stroke="#5c4b43" stroke-width="0.8" opacity="0.5"/>
+  <line x1="79.6" y1="76.5" x2="79.6" y2="58.5" stroke="#C9A05A" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M79.6 52.1 L81.1 56.0 L85.0 57.0 L82.0 59.2 L82.8 63.0 L79.6 60.5 L76.3 63.0 L77.1 59.2 L74.1 57.0 L78.0 56.0 Z" fill="#FFDE5A" stroke="#F2C84B" stroke-width="1.1" stroke-linejoin="round"/>
+  <path d="M49.1 57.5 Q60 63.5 70.9 57.5" fill="none" stroke="#FF9FC4" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="60.0" cy="61.5" r="3.0" fill="#FFD86B" stroke="#E0A93B" stroke-width="1.2"/><path d="M57.9 61.5 L62.1 61.5" stroke="#E0A93B" stroke-width="0.9"/><circle cx="60.0" cy="63.0" r="0.8" fill="#E0A93B"/>
+  <path d="M60.0 29.5 C77.5 30.2 78.8 53.6 71.5 59.9 C66.6 63.5 53.4 63.5 48.5 59.9 C41.2 53.6 42.5 30.2 60.0 29.5 Z" fill="#FBE7C2" stroke="#5c4b43" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M45.8 37.8 L49.1 25.2 L55.4 36.8 Z" fill="#FBE7C2" stroke="#5c4b43" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M48.5 36.8 L49.8 28.5 L54.1 36.1 Z" fill="#FFD9EC"/>
+  <path d="M74.2 37.8 L70.9 25.2 L64.6 36.8 Z" fill="#FBE7C2" stroke="#5c4b43" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M71.5 36.8 L70.2 28.5 L65.9 36.1 Z" fill="#FFD9EC"/>
+  <path d="M49.1 26.2 L50.0 28.3 L52.1 28.9 L50.5 30.1 L50.9 32.2 L49.1 30.8 L47.3 32.2 L47.8 30.1 L46.1 28.9 L48.3 28.3 Z" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1.1" stroke-linejoin="round"/>
+  <ellipse cx="52.7" cy="48.3" rx="3.4" ry="4.3" fill="#5A3E78" stroke="#5c4b43" stroke-width="0.5"/>
+  <circle cx="53.9" cy="46.8" r="1.2" fill="#fff"/>
+  <circle cx="51.4" cy="50.0" r="0.7" fill="#fff"/>
+  <ellipse cx="67.3" cy="48.3" rx="3.4" ry="4.3" fill="#5A3E78" stroke="#5c4b43" stroke-width="0.5"/>
+  <circle cx="68.4" cy="46.8" r="1.2" fill="#fff"/>
+  <circle cx="65.9" cy="50.0" r="0.7" fill="#fff"/>
+  <path d="M57.7 55.2 L62.3 55.2 L60.0 57.5 Z" fill="#FF9FC4" stroke="#E86FA0" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M60.0 57.5 L60.0 58.9 M60.0 58.9 q-2.6 2.5 -4.7 0 M60.0 58.9 q2.6 2.5 4.7 0" fill="none" stroke="#5c4b43" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M49.1 54.7 l-9 -2 M49.1 57.7 l-9 2 M70.9 54.7 l9 -2 M70.9 57.7 l9 2" stroke="#5c4b43" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="47.8" cy="55.2" r="3.3" fill="#FF9FBE" opacity="0.5"/>
+  <circle cx="72.2" cy="55.2" r="3.3" fill="#FF9FBE" opacity="0.5"/>
+  <path d="M70.9 29.2 L66.9 26.3 L66.9 32.0 Z" fill="#FF9FC4" stroke="#E86FA0" stroke-width="1.4" stroke-linejoin="round"/><path d="M70.9 29.2 L74.9 26.3 L74.9 32.0 Z" fill="#FF9FC4" stroke="#E86FA0" stroke-width="1.4" stroke-linejoin="round"/><path d="M68.1 29.2 q-1.2 3.6 -0.4 5.6" fill="none" stroke="#E86FA0" stroke-width="0.8" opacity="0.5"/><circle cx="70.9" cy="29.2" r="1.4" fill="#FF9FC4" stroke="#E86FA0" stroke-width="1.4"/>
+  <path d="M20.0 46.8 L21.0 49.0 L23.2 50.0 L21.0 51.0 L20.0 53.2 L19.0 51.0 L16.8 50.0 L19.0 49.0 Z" fill="#FFF3B3"/>
+  <path d="M100.0 49.4 L100.8 51.2 L102.6 52.0 L100.8 52.8 L100.0 54.6 L99.2 52.8 L97.4 52.0 L99.2 51.2 Z" fill="#FFC2DA"/>
+  <path d="M98.0 81.8 L98.7 83.3 L100.2 84.0 L98.7 84.7 L98.0 86.2 L97.3 84.7 L95.8 84.0 L97.3 83.3 Z" fill="#D9C2F0"/>
+</svg>

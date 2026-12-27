@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Magic aura -->
+  <ellipse cx="32" cy="42" rx="28" ry="22" fill="#6622AA" opacity="0.1"/>
+  <!-- Magic orb (active spell) -->
+  <circle cx="10" cy="20" r="8" fill="#2200AA" stroke="#8844FF" stroke-width="1.5" opacity="0.9"/>
+  <circle cx="10" cy="20" r="5" fill="#4422CC" opacity="0.8"/>
+  <circle cx="10" cy="20" r="3" fill="#8866FF" opacity="0.7"/>
+  <circle cx="8" cy="18" r="1.5" fill="white" opacity="0.8"/>
+  <!-- Spell rune circles -->
+  <circle cx="10" cy="20" r="11" fill="none" stroke="#8844FF" stroke-width="1" stroke-dasharray="3,2" opacity="0.6"/>
+  <!-- Wizard staff (massive) -->
+  <rect x="48" y="8" width="5" height="52" rx="2" fill="#6A4428" stroke="#2A1A08" stroke-width="1.5"/>
+  <!-- Staff orb top -->
+  <circle cx="50" cy="8" r="7" fill="#220088" stroke="#8844FF" stroke-width="2"/>
+  <circle cx="50" cy="8" r="5" fill="#4422AA"/>
+  <circle cx="50" cy="8" r="3" fill="#8866FF" opacity="0.8"/>
+  <circle cx="48.5" cy="6.5" r="1.5" fill="white" opacity="0.8"/>
+  <!-- Staff decorations -->
+  <path d="M46 22 L54 22" stroke="#D4A030" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="50" cy="22" r="2.5" fill="#FFD820" stroke="#D4A030" stroke-width="1"/>
+  <!-- Robes (flowing) -->
+  <path d="M14 34 Q10 50 12 62 L52 62 Q54 50 50 34 Q44 28 32 26 Q20 28 14 34Z" fill="#1A0066" stroke="#220088" stroke-width="2"/>
+  <!-- Robe pattern (magic circles) -->
+  <circle cx="24" cy="44" r="5" fill="none" stroke="#440099" stroke-width="1"/>
+  <circle cx="40" cy="48" r="5" fill="none" stroke="#440099" stroke-width="1"/>
+  <circle cx="32" cy="56" r="4" fill="none" stroke="#440099" stroke-width="1"/>
+  <!-- Rune symbols -->
+  <path d="M22 42 L26 42 M24 40 L24 44" stroke="#8844FF" stroke-width="1" opacity="0.7"/>
+  <path d="M38 46 L42 46 M40 44 L40 48" stroke="#8844FF" stroke-width="1" opacity="0.7"/>
+  <!-- Belt with gems -->
+  <rect x="14" y="40" width="36" height="5" rx="2" fill="#330066" stroke="#440099" stroke-width="1.5"/>
+  <circle cx="24" cy="42" r="3" fill="#FF4488" stroke="#330066" stroke-width="1"/>
+  <circle cx="32" cy="42" r="3" fill="#44AAFF" stroke="#330066" stroke-width="1"/>
+  <circle cx="40" cy="42" r="3" fill="#44FF88" stroke="#330066" stroke-width="1"/>
+  <!-- Head -->
+  <ellipse cx="32" cy="20" rx="14" ry="15" fill="#D0C0A0" stroke="#2A1A08" stroke-width="2"/>
+  <!-- Long white beard -->
+  <path d="M20 28 Q16 38 18 48 Q22 54 24 52 Q26 48 28 52 Q30 56 32 52 Q34 56 36 52 Q38 48 40 52 Q42 54 46 48 Q48 38 44 28" fill="#F0EEE0" stroke="#C0B8A8" stroke-width="1.5"/>
+  <!-- Beard waves -->
+  <path d="M22 36 Q24 40 22 44" stroke="#D0C8B8" stroke-width="1" fill="none"/>
+  <path d="M34 38 Q36 42 34 46" stroke="#D0C8B8" stroke-width="1" fill="none"/>
+  <path d="M42 36 Q40 40 42 44" stroke="#D0C8B8" stroke-width="1" fill="none"/>
+  <!-- Eyes (piercing, ancient) -->
+  <ellipse cx="24" cy="18" rx="5" ry="5.5" fill="#001133" stroke="#2A1A08" stroke-width="1"/>
+  <ellipse cx="24" cy="18" rx="2.5" ry="3" fill="#2244AA"/>
+  <circle cx="22.8" cy="16.5" r="1.2" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="40" cy="18" rx="5" ry="5.5" fill="#001133" stroke="#2A1A08" stroke-width="1"/>
+  <ellipse cx="40" cy="18" rx="2.5" ry="3" fill="#2244AA"/>
+  <circle cx="38.8" cy="16.5" r="1.2" fill="#FFFFFF" opacity="0.9"/>
+  <!-- Bushy eyebrows (old wizard) -->
+  <path d="M18 12 Q24 9 28 12" stroke="#C0B8A8" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M36 12 Q40 9 46 12" stroke="#C0B8A8" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Nose (long, hooked) -->
+  <path d="M30 22 Q26 26 28 30 Q30 32 32 30" stroke="#B09878" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Wizard hat -->
+  <path d="M18 16 L26 0 L38 0 L46 16Z" fill="#1A0066" stroke="#220088" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Hat brim -->
+  <rect x="14" y="14" width="36" height="5" rx="2" fill="#220088" stroke="#1A0066" stroke-width="1.5"/>
+  <!-- Hat star -->
+  <polygon points="32,4 33.5,9 38,9 34.5,12 35.8,17 32,14 28.2,17 29.5,12 26,9 30.5,9" fill="#FFD820" stroke="#C0A810" stroke-width="0.8"/>
+</svg>

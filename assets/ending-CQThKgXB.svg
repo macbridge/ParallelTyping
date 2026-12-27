@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">
+  <!-- Restored world — golden light and peace -->
+  <!-- Sky: warm golden-blue gradient layers -->
+  <rect width="480" height="270" fill="#E8F4FF"/>
+  <rect width="480" height="135" fill="#D4ECFF"/>
+  <rect width="480" height="70"  fill="#C8E8FF"/>
+
+  <!-- Brilliant sun (restored) -->
+  <circle cx="240" cy="55" r="48" fill="#FFF0A0" opacity="0.3"/>
+  <circle cx="240" cy="55" r="36" fill="#FFFBD0" opacity="0.6"/>
+  <circle cx="240" cy="55" r="26" fill="#FFFAE8"/>
+  <!-- Sun rays (many) -->
+  <line x1="240" y1="5"  x2="240" y2="0"  stroke="#FFE840" stroke-width="3" stroke-linecap="round"/>
+  <line x1="208" y1="15" x2="205" y2="10" stroke="#FFE840" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="272" y1="15" x2="275" y2="10" stroke="#FFE840" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="192" y1="40" x2="188" y2="36" stroke="#FFE840" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="288" y1="40" x2="292" y2="36" stroke="#FFE840" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="192" y1="70" x2="188" y2="74" stroke="#FFE840" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="288" y1="70" x2="292" y2="74" stroke="#FFE840" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="208" y1="95" x2="205" y2="100" stroke="#FFE840" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="272" y1="95" x2="275" y2="100" stroke="#FFE840" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="240" y1="105" x2="240" y2="110" stroke="#FFE840" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Rainbow arc -->
+  <path d="M30 190 Q240 60 450 190" fill="none" stroke="#FF4444" stroke-width="4" opacity="0.5"/>
+  <path d="M38 193 Q240 72 442 193" fill="none" stroke="#FF8844" stroke-width="4" opacity="0.5"/>
+  <path d="M46 196 Q240 82 434 196" fill="none" stroke="#FFEE44" stroke-width="4" opacity="0.5"/>
+  <path d="M54 199 Q240 92 426 199" fill="none" stroke="#44EE44" stroke-width="4" opacity="0.5"/>
+  <path d="M62 202 Q240 100 418 202" fill="none" stroke="#4488FF" stroke-width="4" opacity="0.5"/>
+  <path d="M70 204 Q240 108 410 204" fill="none" stroke="#8844FF" stroke-width="4" opacity="0.5"/>
+
+  <!-- Bright clouds -->
+  <ellipse cx="70"  cy="52" rx="55" ry="18" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="45"  cy="57" rx="30" ry="14" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="96"  cy="56" rx="28" ry="13" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="70"  cy="44" rx="35" ry="18" fill="#FFFFFF" opacity="0.95"/>
+  <ellipse cx="400" cy="45" rx="52" ry="17" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="374" cy="50" rx="28" ry="13" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="426" cy="50" rx="26" ry="12" fill="#FFFFFF" opacity="0.9"/>
+  <ellipse cx="400" cy="37" rx="33" ry="16" fill="#FFFFFF" opacity="0.95"/>
+
+  <!-- Restored rolling hills (bright) -->
+  <polygon points="0,160 60,128 120,142 180,118 240,132 300,115 360,130 420,115 480,128 480,270 0,270" fill="#88DD44"/>
+  <polygon points="0,190 55,172 110,182 165,162 220,176 275,158 330,172 385,156 440,170 480,162 480,270 0,270" fill="#66CC28"/>
+
+  <!-- Restored Temple of Words (central) -->
+  <!-- Temple glow base -->
+  <ellipse cx="240" cy="158" rx="90" ry="20" fill="#FFD840" opacity="0.25"/>
+  <!-- Temple base -->
+  <rect x="190" y="145" width="100" height="55" fill="#E8DCC0" stroke="#C8A840" stroke-width="2"/>
+  <!-- Temple steps -->
+  <rect x="178" y="158" width="124" height="8"  fill="#DDD0B0" stroke="#C8A840" stroke-width="1.5"/>
+  <rect x="170" y="166" width="140" height="8"  fill="#D4C8A8" stroke="#C8A840" stroke-width="1.5"/>
+  <!-- Temple columns -->
+  <rect x="195" y="132" width="8" height="22" fill="#E8DCC0" stroke="#C8A840" stroke-width="1.5"/>
+  <rect x="214" y="132" width="8" height="22" fill="#E8DCC0" stroke="#C8A840" stroke-width="1.5"/>
+  <rect x="258" y="132" width="8" height="22" fill="#E8DCC0" stroke="#C8A840" stroke-width="1.5"/>
+  <rect x="277" y="132" width="8" height="22" fill="#E8DCC0" stroke="#C8A840" stroke-width="1.5"/>
+  <!-- Temple roof -->
+  <polygon points="178,132 302,132 284,110 196,110" fill="#C8A440" stroke="#A07828" stroke-width="2"/>
+  <polygon points="196,110 284,110 266,96 214,96"  fill="#D4AA44" stroke="#A07828" stroke-width="1.5"/>
+  <polygon points="214,96 266,96 252,88 228,88"   fill="#E0B848" stroke="#A07828" stroke-width="1.5"/>
+  <!-- Spire -->
+  <polygon points="228,88 252,88 240,68" fill="#DDB040" stroke="#A07828" stroke-width="1.5"/>
+  <circle cx="240" cy="68" r="5" fill="#FFE840"/>
+  <circle cx="240" cy="68" r="8" fill="#FFD840" opacity="0.5"/>
+  <!-- Temple door (glowing) -->
+  <rect x="227" y="155" width="26" height="45" rx="4" fill="#FFE880" stroke="#C8A440" stroke-width="1.5"/>
+  <rect x="229" y="157" width="22" height="41" rx="3" fill="#FFEE90" opacity="0.8"/>
+  <!-- Temple light emanation -->
+  <ellipse cx="240" cy="177" rx="16" ry="24" fill="#FFE840" opacity="0.2"/>
+  <ellipse cx="240" cy="177" rx="10" ry="18" fill="#FFEE60" opacity="0.25"/>
+  <!-- Temple glow beams -->
+  <line x1="240" y1="68" x2="200" y2="40"  stroke="#FFE840" stroke-width="1.5" opacity="0.3"/>
+  <line x1="240" y1="68" x2="280" y2="40"  stroke="#FFE840" stroke-width="1.5" opacity="0.3"/>
+  <line x1="240" y1="68" x2="240" y2="35"  stroke="#FFE840" stroke-width="2"   opacity="0.35"/>
+  <line x1="240" y1="68" x2="175" y2="55"  stroke="#FFE840" stroke-width="1"   opacity="0.2"/>
+  <line x1="240" y1="68" x2="305" y2="55"  stroke="#FFE840" stroke-width="1"   opacity="0.2"/>
+
+  <!-- Floating restored letters/words (peaceful) -->
+  <text x="95"  y="120" font-family="serif" font-size="16" fill="#4488CC" opacity="0.6" transform="rotate(-10,95,120)">言</text>
+  <text x="120" y="100" font-family="serif" font-size="14" fill="#6688AA" opacity="0.5" transform="rotate(8,120,100)">葉</text>
+  <text x="355" y="115" font-family="serif" font-size="16" fill="#4488CC" opacity="0.6" transform="rotate(12,355,115)">愛</text>
+  <text x="335" y="98"  font-family="serif" font-size="14" fill="#6688AA" opacity="0.5" transform="rotate(-6,335,98)">絆</text>
+  <text x="160" y="88"  font-family="serif" font-size="12" fill="#8899BB" opacity="0.5" transform="rotate(-14,160,88)">夢</text>
+  <text x="310" y="85"  font-family="serif" font-size="12" fill="#8899BB" opacity="0.5" transform="rotate(16,310,85)">光</text>
+  <text x="75"  y="82"  font-family="serif" font-size="10" fill="#AABBCC" opacity="0.4" transform="rotate(10,75,82)">A</text>
+  <text x="400" y="78"  font-family="serif" font-size="10" fill="#AABBCC" opacity="0.4" transform="rotate(-12,400,78)">あ</text>
+
+  <!-- Taylin sparkle particles -->
+  <circle cx="178" cy="148" r="4" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="302" cy="148" r="4" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="165" cy="138" r="3" fill="#FFEEAA" opacity="0.6"/>
+  <circle cx="315" cy="136" r="3" fill="#FFEEAA" opacity="0.6"/>
+  <circle cx="155" cy="152" r="2" fill="#FFFFCC" opacity="0.5"/>
+  <circle cx="325" cy="150" r="2" fill="#FFFFCC" opacity="0.5"/>
+
+  <!-- Flowers in foreground -->
+  <circle cx="40"  cy="238" r="5" fill="#FF6688"/>
+  <circle cx="65"  cy="248" r="4" fill="#FFDD44"/>
+  <circle cx="90"  cy="242" r="5" fill="#FF88AA"/>
+  <circle cx="380" cy="240" r="5" fill="#FF6688"/>
+  <circle cx="405" cy="250" r="4" fill="#FFDD44"/>
+  <circle cx="430" cy="244" r="5" fill="#FF88AA"/>
+  <circle cx="130" cy="250" r="3" fill="#88DDFF"/>
+  <circle cx="340" cy="252" r="3" fill="#88DDFF"/>
+
+  <!-- Foreground bright grass -->
+  <rect x="0" y="238" width="480" height="32" fill="#66BB30"/>
+  <rect x="0" y="255" width="480" height="15" fill="#55AA20"/>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">
+  <!-- Crystal dragon's lair — dramatic blue/cyan -->
+  <rect width="480" height="270" fill="#04061A"/>
+
+  <!-- Background cave depth -->
+  <ellipse cx="240" cy="135" rx="240" ry="135" fill="#08102A"/>
+
+  <!-- Massive crystal formations (background) -->
+  <!-- Far back crystals (large, pale) -->
+  <polygon points="60,270  80,270  70,130"  fill="#1A2A66" stroke="#2233AA" stroke-width="1" opacity="0.6"/>
+  <polygon points="90,270  115,270 102,115" fill="#182260" stroke="#1A2A88" stroke-width="1" opacity="0.6"/>
+  <polygon points="140,270 158,270 149,140" fill="#1A2A66" stroke="#2233AA" stroke-width="1" opacity="0.6"/>
+  <polygon points="320,270 338,270 329,138" fill="#1A2A66" stroke="#2233AA" stroke-width="1" opacity="0.6"/>
+  <polygon points="365,270 385,270 375,118" fill="#182260" stroke="#1A2A88" stroke-width="1" opacity="0.6"/>
+  <polygon points="398,270 418,270 408,132" fill="#1A2A66" stroke="#2233AA" stroke-width="1" opacity="0.6"/>
+
+  <!-- Large crystals (mid) — brighter -->
+  <polygon points="30,270  48,270  39,160"  fill="#2244AA" stroke="#4466EE" stroke-width="2"/>
+  <polygon points="52,270  72,270  62,145"  fill="#1A3A99" stroke="#3355DD" stroke-width="2"/>
+  <polygon points="170,270 192,270 181,148" fill="#2244AA" stroke="#4466EE" stroke-width="2"/>
+  <polygon points="196,270 212,270 204,162" fill="#2255BB" stroke="#4477FF" stroke-width="1.5"/>
+  <polygon points="268,270 284,270 276,155" fill="#2255BB" stroke="#4477FF" stroke-width="1.5"/>
+  <polygon points="290,270 310,270 300,144" fill="#2244AA" stroke="#4466EE" stroke-width="2"/>
+  <polygon points="428,270 448,270 438,158" fill="#1A3A99" stroke="#3355DD" stroke-width="2"/>
+  <polygon points="450,270 470,270 460,164" fill="#2244AA" stroke="#4466EE" stroke-width="2"/>
+
+  <!-- Central mega crystal cluster -->
+  <polygon points="210,270 226,270 218,100" fill="#3355CC" stroke="#5577FF" stroke-width="2.5"/>
+  <polygon points="230,270 250,270 240,80"  fill="#2244BB" stroke="#4466EE" stroke-width="3"/>
+  <polygon points="252,270 268,270 260,98"  fill="#3355CC" stroke="#5577FF" stroke-width="2.5"/>
+  <!-- Center crystal glow -->
+  <ellipse cx="240" cy="175" rx="55" ry="80" fill="#3366FF" opacity="0.15"/>
+  <ellipse cx="240" cy="155" rx="35" ry="55" fill="#4488FF" opacity="0.12"/>
+  <ellipse cx="240" cy="130" rx="20" ry="30" fill="#66AAFF" opacity="0.10"/>
+  <!-- Crystal tip glow -->
+  <circle cx="240" cy="80" r="8"  fill="#88CCFF" opacity="0.6"/>
+  <circle cx="240" cy="80" r="14" fill="#4488FF" opacity="0.25"/>
+  <circle cx="240" cy="80" r="22" fill="#2244BB" opacity="0.12"/>
+  <circle cx="218" cy="100" r="5" fill="#88CCFF" opacity="0.5"/>
+  <circle cx="260" cy="98"  r="5" fill="#88CCFF" opacity="0.5"/>
+
+  <!-- Side crystal glows -->
+  <ellipse cx="62"  cy="200" rx="30" ry="45" fill="#2244AA" opacity="0.12"/>
+  <ellipse cx="181" cy="195" rx="25" ry="38" fill="#2244AA" opacity="0.10"/>
+  <ellipse cx="300" cy="195" rx="25" ry="38" fill="#2244AA" opacity="0.10"/>
+  <ellipse cx="438" cy="200" rx="28" ry="42" fill="#2244AA" opacity="0.12"/>
+
+  <!-- Ceiling stalactites (crystal) -->
+  <polygon points="55,0  65,0  60,55"  fill="#1A2A66" stroke="#2233AA" stroke-width="1.5"/>
+  <polygon points="110,0 122,0 116,48" fill="#2244AA" stroke="#3355CC" stroke-width="1.5"/>
+  <polygon points="165,0 175,0 170,60" fill="#1A2A66" stroke="#2233AA" stroke-width="1.5"/>
+  <polygon points="220,0 232,0 226,52" fill="#2244BB" stroke="#4466EE" stroke-width="1.5"/>
+  <polygon points="248,0 260,0 254,58" fill="#2244BB" stroke="#4466EE" stroke-width="1.5"/>
+  <polygon points="305,0 315,0 310,50" fill="#1A2A66" stroke="#2233AA" stroke-width="1.5"/>
+  <polygon points="358,0 368,0 363,56" fill="#2244AA" stroke="#3355CC" stroke-width="1.5"/>
+  <polygon points="412,0 422,0 417,44" fill="#1A2A66" stroke="#2233AA" stroke-width="1.5"/>
+
+  <!-- Reflective underground lake -->
+  <ellipse cx="240" cy="262" rx="220" ry="16" fill="#04081A" stroke="#1A2A66" stroke-width="1.5"/>
+  <!-- Reflections -->
+  <ellipse cx="240" cy="263" rx="22" ry="5" fill="#3355CC" opacity="0.25"/>
+  <ellipse cx="180" cy="262" rx="12" ry="3" fill="#2244AA" opacity="0.2"/>
+  <ellipse cx="300" cy="262" rx="12" ry="3" fill="#2244AA" opacity="0.2"/>
+
+  <!-- Floating crystal shards (magical atmosphere) -->
+  <polygon points="140,85 146,85 143,72"  fill="#88BBFF" opacity="0.5"/>
+  <polygon points="330,90 336,90 333,78"  fill="#88BBFF" opacity="0.5"/>
+  <polygon points="95,110 100,110 97,100" fill="#AADDFF" opacity="0.4"/>
+  <polygon points="380,108 385,108 382,98" fill="#AADDFF" opacity="0.4"/>
+</svg>

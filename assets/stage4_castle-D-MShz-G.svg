@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">
+  <!-- Ominous red/purple sky -->
+  <rect width="480" height="270" fill="#180408"/>
+  <rect width="480" height="130" fill="#220608"/>
+  <rect width="480" height="65"  fill="#2E0A0C"/>
+  <!-- Blood-red horizon glow -->
+  <ellipse cx="240" cy="145" rx="280" ry="55" fill="#4A0808" opacity="0.5"/>
+  <ellipse cx="240" cy="148" rx="180" ry="35" fill="#660A0A" opacity="0.4"/>
+  <ellipse cx="240" cy="150" rx="100" ry="20" fill="#880C0C" opacity="0.3"/>
+
+  <!-- Dark storm clouds -->
+  <ellipse cx="60"  cy="30"  rx="70" ry="22" fill="#180408" opacity="0.95"/>
+  <ellipse cx="55"  cy="38"  rx="50" ry="16" fill="#200608" opacity="0.95"/>
+  <ellipse cx="180" cy="22"  rx="85" ry="26" fill="#180408" opacity="0.90"/>
+  <ellipse cx="175" cy="30"  rx="65" ry="20" fill="#1E0606" opacity="0.90"/>
+  <ellipse cx="340" cy="25"  rx="80" ry="24" fill="#180408" opacity="0.90"/>
+  <ellipse cx="450" cy="35"  rx="60" ry="18" fill="#1E0606" opacity="0.90"/>
+
+  <!-- Lightning bolt (left) -->
+  <polyline points="95,0 88,42 98,42 84,90" stroke="#FFFF88" stroke-width="2" fill="none" opacity="0.7"/>
+  <polyline points="95,0 88,42 98,42 84,90" stroke="#FFFFAA" stroke-width="1" fill="none" opacity="0.9"/>
+  <!-- Lightning bolt (right) -->
+  <polyline points="385,5 378,50 388,50 372,95" stroke="#FFFF88" stroke-width="2" fill="none" opacity="0.6"/>
+
+  <!-- Distant dark mountains -->
+  <polygon points="0,175 40,145 80,160 120,132 160,150 200,128 240,145 280,126 320,144 360,128 400,148 440,132 480,148 480,270 0,270" fill="#0E0408"/>
+
+  <!-- Castle silhouette — main body -->
+  <rect x="160" y="110" width="160" height="130" fill="#0C0208"/>
+  <!-- Castle battlements (top) -->
+  <rect x="155" y="98"  width="20" height="16" fill="#0C0208"/>
+  <rect x="183" y="98"  width="20" height="16" fill="#0C0208"/>
+  <rect x="211" y="98"  width="20" height="16" fill="#0C0208"/>
+  <rect x="239" y="98"  width="20" height="16" fill="#0C0208"/>
+  <rect x="267" y="98"  width="20" height="16" fill="#0C0208"/>
+  <rect x="295" y="98"  width="20" height="16" fill="#0C0208"/>
+  <rect x="155" y="110" width="165" height="4"  fill="#080106"/>
+  <!-- Main gate -->
+  <rect x="210" y="175" width="60" height="65" fill="#060104" stroke="#220408" stroke-width="2"/>
+  <!-- Gate arch -->
+  <path d="M210 175 Q240 155 270 175" fill="#060104" stroke="#220408" stroke-width="2"/>
+  <!-- Gate bars (iron) -->
+  <line x1="225" y1="165" x2="225" y2="240" stroke="#1A0608" stroke-width="3"/>
+  <line x1="240" y1="162" x2="240" y2="240" stroke="#1A0608" stroke-width="3"/>
+  <line x1="255" y1="165" x2="255" y2="240" stroke="#1A0608" stroke-width="3"/>
+  <line x1="210" y1="190" x2="270" y2="190" stroke="#1A0608" stroke-width="2"/>
+  <line x1="210" y1="210" x2="270" y2="210" stroke="#1A0608" stroke-width="2"/>
+  <!-- Eerie red window glow -->
+  <rect x="175" y="135" width="18" height="22" rx="4" fill="#440808" stroke="#660A0A" stroke-width="1.5"/>
+  <rect x="177" y="137" width="14" height="18" rx="3" fill="#660808" opacity="0.8"/>
+  <rect x="287" y="135" width="18" height="22" rx="4" fill="#440808" stroke="#660A0A" stroke-width="1.5"/>
+  <rect x="289" y="137" width="14" height="18" rx="3" fill="#660808" opacity="0.8"/>
+
+  <!-- Left tower -->
+  <rect x="110" y="128" width="55" height="112" fill="#0A0106"/>
+  <polygon points="105,128 170,128 137,100" fill="#080104"/>
+  <!-- Tower battlements -->
+  <rect x="105" y="120" width="14" height="12" fill="#0A0106"/>
+  <rect x="124" y="120" width="14" height="12" fill="#0A0106"/>
+  <rect x="143" y="120" width="14" height="12" fill="#0A0106"/>
+  <rect x="162" y="120" width="12" height="12" fill="#0A0106"/>
+  <!-- Tower window -->
+  <rect x="130" y="155" width="14" height="18" rx="3" fill="#440808" stroke="#660A0A" stroke-width="1.5"/>
+  <rect x="132" y="157" width="10" height="14" rx="2" fill="#770A0A" opacity="0.8"/>
+
+  <!-- Right tower -->
+  <rect x="315" y="128" width="55" height="112" fill="#0A0106"/>
+  <polygon points="310,128 375,128 342,100" fill="#080104"/>
+  <!-- Tower battlements -->
+  <rect x="310" y="120" width="14" height="12" fill="#0A0106"/>
+  <rect x="329" y="120" width="14" height="12" fill="#0A0106"/>
+  <rect x="348" y="120" width="14" height="12" fill="#0A0106"/>
+  <rect x="367" y="120" width="12" height="12" fill="#0A0106"/>
+  <!-- Tower window -->
+  <rect x="336" y="155" width="14" height="18" rx="3" fill="#440808" stroke="#660A0A" stroke-width="1.5"/>
+  <rect x="338" y="157" width="10" height="14" rx="2" fill="#770A0A" opacity="0.8"/>
+
+  <!-- Castle keep (center top spire) -->
+  <rect x="222" y="68" width="36" height="38" fill="#0A0106"/>
+  <polygon points="218,68 262,68 240,44" fill="#080104"/>
+  <!-- Keep flag (dark) -->
+  <line x1="240" y1="44" x2="240" y2="30" stroke="#0A0106" stroke-width="2"/>
+  <polygon points="240,30 260,36 240,42" fill="#440808"/>
+
+  <!-- Drawbridge (lowered) -->
+  <rect x="210" y="238" width="60" height="12" fill="#0A0106" stroke="#160408" stroke-width="1.5"/>
+  <!-- Chains -->
+  <line x1="215" y1="175" x2="212" y2="238" stroke="#1A0608" stroke-width="2"/>
+  <line x1="265" y1="175" x2="268" y2="238" stroke="#1A0608" stroke-width="2"/>
+
+  <!-- Ground (dark) -->
+  <rect x="0" y="248" width="480" height="22" fill="#0A0206"/>
+  <!-- Moat suggestion -->
+  <ellipse cx="240" cy="252" rx="100" ry="6" fill="#060104" stroke="#1A0408" stroke-width="1"/>
+</svg>

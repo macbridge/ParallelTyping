@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270">
+  <!-- Dusk sky — dark and ominous -->
+  <rect width="480" height="270" fill="#1A0808"/>
+  <rect width="480" height="140" fill="#2A0C0C"/>
+  <rect width="480" height="80"  fill="#3A1010"/>
+  <!-- Dim horizon glow (dying sun) -->
+  <ellipse cx="240" cy="130" rx="180" ry="40" fill="#5A1A00" opacity="0.4"/>
+  <ellipse cx="240" cy="130" rx="100" ry="20" fill="#7A2400" opacity="0.3"/>
+
+  <!-- Dark clouds -->
+  <ellipse cx="80"  cy="55" rx="70" ry="22" fill="#220808" opacity="0.9"/>
+  <ellipse cx="200" cy="40" rx="90" ry="25" fill="#1A0606" opacity="0.9"/>
+  <ellipse cx="360" cy="50" rx="80" ry="20" fill="#220808" opacity="0.9"/>
+  <ellipse cx="450" cy="35" rx="60" ry="18" fill="#1A0606" opacity="0.8"/>
+
+  <!-- Distant broken mountain silhouette -->
+  <polygon points="0,180 30,148 60,165 90,130 130,152 165,125 195,145 230,120 265,140 300,118 340,138 380,122 415,142 450,128 480,145 480,270 0,270" fill="#0E0606"/>
+
+  <!-- Ruined village silhouettes -->
+  <!-- House 1 (left, broken) -->
+  <rect x="30" y="188" width="45" height="52" fill="#140808"/>
+  <polygon points="25,188 80,188 62,168 43,168" fill="#100606"/>
+  <!-- broken chimney -->
+  <rect x="55" y="162" width="8" height="12" fill="#120808"/>
+  <rect x="57" y="160" width="4" height="4" fill="#0A0404"/>
+  <!-- crack in wall -->
+  <line x1="45" y1="195" x2="50" y2="210" stroke="#0A0404" stroke-width="2"/>
+
+  <!-- House 2 (center-left, partially collapsed) -->
+  <rect x="105" y="195" width="55" height="45" fill="#120606"/>
+  <polygon points="100,195 165,195 150,172 115,172" fill="#0E0404"/>
+  <!-- collapsed section -->
+  <polygon points="145,195 165,195 165,185" fill="#0A0404"/>
+
+  <!-- House 3 (center, intact but dark) -->
+  <rect x="210" y="182" width="60" height="58" fill="#160808"/>
+  <polygon points="204,182 276,182 258,158 222,158" fill="#120606"/>
+  <rect x="226" y="200" width="12" height="18" fill="#0A0404"/>
+  <rect x="248" y="200" width="12" height="18" fill="#0A0404"/>
+  <!-- eerie window glow -->
+  <rect x="227" y="201" width="10" height="16" fill="#2A0A00" opacity="0.6"/>
+  <rect x="249" y="201" width="10" height="16" fill="#2A0A00" opacity="0.4"/>
+
+  <!-- House 4 (right) -->
+  <rect x="350" y="190" width="50" height="50" fill="#140606"/>
+  <polygon points="345,190 405,190 388,170 362,170" fill="#100404"/>
+
+  <!-- House 5 (far right, small) -->
+  <rect x="420" y="200" width="40" height="40" fill="#120606"/>
+  <polygon points="415,200 465,200 450,182 430,182" fill="#0E0404"/>
+
+  <!-- Floating BUG characters (corrupted letters) -->
+  <text x="70"  y="110" font-family="monospace" font-size="16" fill="#FF2200" opacity="0.7" transform="rotate(-12,70,110)">あ</text>
+  <text x="140" y="95"  font-family="monospace" font-size="14" fill="#FF3300" opacity="0.6" transform="rotate(8,140,95)">■</text>
+  <text x="210" y="108" font-family="monospace" font-size="12" fill="#CC1100" opacity="0.7" transform="rotate(-5,210,108)">？</text>
+  <text x="300" y="90"  font-family="monospace" font-size="16" fill="#FF2200" opacity="0.6" transform="rotate(15,300,90)">□</text>
+  <text x="370" y="102" font-family="monospace" font-size="14" fill="#FF3300" opacity="0.7" transform="rotate(-10,370,102)">が</text>
+  <text x="430" y="88"  font-family="monospace" font-size="12" fill="#CC1100" opacity="0.5" transform="rotate(6,430,88)">▲</text>
+  <!-- smaller glitches -->
+  <text x="95"  y="148" font-family="monospace" font-size="10" fill="#FF1100" opacity="0.4" transform="rotate(20,95,148)">!</text>
+  <text x="255" y="138" font-family="monospace" font-size="10" fill="#FF2200" opacity="0.4" transform="rotate(-18,255,138)">?</text>
+  <text x="335" y="145" font-family="monospace" font-size="10" fill="#CC1100" opacity="0.4" transform="rotate(12,335,145)">×</text>
+
+  <!-- Taylin sparkle hint (faint glow bottom-left) -->
+  <circle cx="55" cy="230" r="18" fill="#AADDFF" opacity="0.08"/>
+  <circle cx="55" cy="230" r="10" fill="#88BBFF" opacity="0.12"/>
+  <circle cx="55" cy="230" r="5"  fill="#FFFFFF" opacity="0.15"/>
+
+  <!-- Ground -->
+  <rect x="0" y="238" width="480" height="32" fill="#0C0404"/>
+  <!-- subtle path -->
+  <ellipse cx="240" cy="250" rx="60" ry="6" fill="#160808" opacity="0.6"/>
+</svg>

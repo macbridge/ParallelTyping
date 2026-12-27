@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Glitch reality background distortion -->
+  <rect x="0" y="0" width="64" height="64" fill="none"/>
+  <!-- Glitch blocks -->
+  <rect x="2" y="6" width="8" height="3" fill="#FF0044" opacity="0.4"/>
+  <rect x="54" y="10" width="10" height="2" fill="#00FFFF" opacity="0.3"/>
+  <rect x="0" y="50" width="6" height="4" fill="#FF0044" opacity="0.4"/>
+  <rect x="58" y="48" width="6" height="3" fill="#00FFFF" opacity="0.3"/>
+  <rect x="4" y="30" width="4" height="2" fill="#FFFF00" opacity="0.4"/>
+  <!-- Reality tear/singularity aura -->
+  <ellipse cx="32" cy="32" rx="30" ry="28" fill="#000000" opacity="0.3"/>
+  <ellipse cx="32" cy="32" rx="26" ry="24" fill="none" stroke="#FF0044" stroke-width="1.5" stroke-dasharray="4,2" opacity="0.8"/>
+  <ellipse cx="32" cy="32" rx="22" ry="20" fill="none" stroke="#00FFFF" stroke-width="1" stroke-dasharray="3,3" opacity="0.6"/>
+  <!-- Body (massive cosmic entity) -->
+  <path d="M10 36 Q8 54 12 60 L52 60 Q56 54 54 36 Q48 28 32 26 Q16 28 10 36Z" fill="#0A0A1A" stroke="#FF0044" stroke-width="2.5"/>
+  <!-- Circuit/code pattern on body -->
+  <path d="M16 40 L20 40 L20 44 L28 44" stroke="#00FFFF" stroke-width="1" fill="none" opacity="0.7"/>
+  <path d="M48 40 L44 40 L44 44 L36 44" stroke="#00FFFF" stroke-width="1" fill="none" opacity="0.7"/>
+  <path d="M20 52 L24 48 L32 48 L36 52 L40 48 L44 52" stroke="#FF0044" stroke-width="1" fill="none" opacity="0.6"/>
+  <!-- Binary code on body -->
+  <text x="14" y="50" font-size="5" fill="#00FFFF" font-family="monospace" opacity="0.6">01001</text>
+  <text x="38" y="50" font-size="5" fill="#00FFFF" font-family="monospace" opacity="0.6">10110</text>
+  <!-- Dark energy hands/claws -->
+  <path d="M10 36 L2 30 L6 38 L0 42 L8 44" fill="#0A0A1A" stroke="#FF0044" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M54 36 L62 30 L58 38 L64 42 L56 44" fill="#0A0A1A" stroke="#FF0044" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Claw fingers -->
+  <path d="M2 30 L0 26 M6 38 L2 36 M0 42 L-2 46" stroke="#FF0044" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M62 30 L64 26 M58 38 L62 36 M64 42 L66 46" stroke="#FF0044" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Head (cosmic horror face) -->
+  <path d="M10 20 Q10 6 32 4 Q54 6 54 20 L54 30 L10 30Z" fill="#0A0A1A" stroke="#FF0044" stroke-width="2.5"/>
+  <!-- Code scrolling on face -->
+  <text x="12" y="16" font-size="3.5" fill="#00FFFF" font-family="monospace" opacity="0.4">ERROR:SEGFAULT_IN_REALITY</text>
+  <!-- Multiple glitching eyes -->
+  <rect x="14" y="14" width="10" height="10" rx="2" fill="#000000" stroke="#FF0044" stroke-width="1.5"/>
+  <rect x="27" y="14" width="10" height="10" rx="2" fill="#000000" stroke="#00FFFF" stroke-width="1.5"/>
+  <rect x="40" y="14" width="10" height="10" rx="2" fill="#000000" stroke="#FF0044" stroke-width="1.5"/>
+  <!-- Eye glow (one per eye, different colors) -->
+  <ellipse cx="19" cy="19" rx="3.5" ry="3.5" fill="#FF0044" opacity="0.9"/>
+  <circle cx="17.5" cy="17.5" r="1.2" fill="#FFFFFF" opacity="0.8"/>
+  <ellipse cx="32" cy="19" rx="3.5" ry="3.5" fill="#00FFFF" opacity="0.9"/>
+  <circle cx="30.5" cy="17.5" r="1.2" fill="#FFFFFF" opacity="0.8"/>
+  <ellipse cx="45" cy="19" rx="3.5" ry="3.5" fill="#FF0044" opacity="0.9"/>
+  <circle cx="43.5" cy="17.5" r="1.2" fill="#FFFFFF" opacity="0.8"/>
+  <!-- No visible nose (entity beyond physical) -->
+  <!-- Mouth (keyboard keys forming teeth!) -->
+  <rect x="12" y="26" width="40" height="6" rx="1" fill="#001111" stroke="#00FFFF" stroke-width="1.5"/>
+  <rect x="14" y="27" width="6" height="4" rx="1" fill="#003333" stroke="#00FFFF" stroke-width="0.8"/>
+  <rect x="22" y="27" width="6" height="4" rx="1" fill="#003333" stroke="#00FFFF" stroke-width="0.8"/>
+  <rect x="30" y="27" width="6" height="4" rx="1" fill="#003333" stroke="#00FFFF" stroke-width="0.8"/>
+  <rect x="38" y="27" width="6" height="4" rx="1" fill="#003333" stroke="#00FFFF" stroke-width="0.8"/>
+  <text x="14.5" y="30.5" font-size="3" fill="#00FFFF" font-family="monospace">BUG</text>
+  <text x="22.5" y="30.5" font-size="3" fill="#FF0044" font-family="monospace">ERR</text>
+  <text x="31" y="30.5" font-size="3" fill="#00FFFF" font-family="monospace">NUL</text>
+  <text x="39" y="30.5" font-size="3" fill="#FF0044" font-family="monospace">INF</text>
+  <!-- Crown of code/singularity -->
+  <path d="M16 8 L18 2 L22 8 L26 2 L30 8 L32 2 L34 8 L38 2 L42 8 L46 2 L48 8" fill="none" stroke="#FF0044" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Singularity gem (unstable) -->
+  <polygon points="32,3 34,6 37,6 35,8 36,11 32,9 28,11 29,8 27,6 30,6" fill="#FF0044" stroke="#FFFFFF" stroke-width="0.8"/>
+  <circle cx="32" cy="7" r="1.5" fill="#FFFFFF" opacity="0.9"/>
+  <!-- Legs (broken, digital) -->
+  <rect x="16" y="58" width="10" height="6" rx="2" fill="#0A0A1A" stroke="#00FFFF" stroke-width="1.5"/>
+  <rect x="38" y="58" width="10" height="6" rx="2" fill="#0A0A1A" stroke="#FF0044" stroke-width="1.5"/>
+  <!-- Glitch lines on legs -->
+  <line x1="16" y1="61" x2="26" y2="61" stroke="#00FFFF" stroke-width="1" opacity="0.6"/>
+  <line x1="38" y1="61" x2="48" y2="61" stroke="#FF0044" stroke-width="1" opacity="0.6"/>
+</svg>

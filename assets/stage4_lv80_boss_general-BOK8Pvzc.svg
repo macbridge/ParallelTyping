@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Dark boss aura -->
+  <ellipse cx="32" cy="34" rx="30" ry="28" fill="#330000" opacity="0.2"/>
+  <!-- Shadow -->
+  <ellipse cx="32" cy="63" rx="26" ry="4" fill="#000000" opacity="0.6"/>
+  <!-- Massive dark sword (held right) -->
+  <!-- Pommel -->
+  <ellipse cx="54" cy="58" rx="4" ry="3" fill="#111122" stroke="#334477" stroke-width="1.5"/>
+  <!-- Handle -->
+  <rect x="52" y="42" width="4" height="16" fill="#222233" stroke="#334477" stroke-width="1.5"/>
+  <!-- Guard -->
+  <path d="M46 42 L44 38 L62 38 L60 42Z" fill="#334477" stroke="#112244" stroke-width="2"/>
+  <!-- Blade (massive, black-silver) -->
+  <path d="M50 38 Q58 20 56 4 Q52 16 48 38" fill="#1A1A2A" stroke="#334477" stroke-width="2"/>
+  <path d="M52 38 Q58 22 56 6" stroke="#6688AA" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <!-- Red runes on blade -->
+  <path d="M52 20 L54 24 L50 24" stroke="#CC2222" stroke-width="1" fill="none"/>
+  <path d="M53 28 L55 32 L51 32" stroke="#CC2222" stroke-width="1" fill="none"/>
+  <!-- Left arm (raised, armored) -->
+  <rect x="4" y="28" width="12" height="18" rx="3" fill="#2A2A3A" stroke="#112244" stroke-width="2"/>
+  <ellipse cx="10" cy="28" rx="7" ry="4.5" fill="#334477" stroke="#112244" stroke-width="1.5"/>
+  <!-- Fist -->
+  <rect x="4" y="42" width="12" height="9" rx="3" fill="#334477" stroke="#112244" stroke-width="1.5"/>
+  <path d="M5 44 L15 44 M5 47 L15 47" stroke="#445588" stroke-width="1" opacity="0.7"/>
+  <!-- Body (full heavy black plate) -->
+  <path d="M12 32 Q10 54 12 60 L52 60 Q54 54 52 32 Q46 26 32 24 Q18 26 12 32Z" fill="#2A2A3A" stroke="#112244" stroke-width="2.5"/>
+  <!-- Chest plate (black-gold emblem) -->
+  <ellipse cx="32" cy="44" rx="14" ry="12" fill="#1A1A2A" stroke="#334477" stroke-width="2"/>
+  <!-- Demon skull emblem on chest -->
+  <ellipse cx="32" cy="42" rx="8" ry="7" fill="#220022" stroke="#CC2222" stroke-width="1.5"/>
+  <ellipse cx="28" cy="41" rx="2.5" ry="2.5" fill="#CC2222" opacity="0.9"/>
+  <ellipse cx="36" cy="41" rx="2.5" ry="2.5" fill="#CC2222" opacity="0.9"/>
+  <path d="M28 46 Q32 50 36 46" stroke="#CC2222" stroke-width="1" fill="none"/>
+  <!-- Shoulder plate spikes -->
+  <path d="M10 32 L6 26 L12 30" fill="#334477" stroke="#112244" stroke-width="1.5"/>
+  <path d="M8 28 L4 22 L10 26" fill="#334477" stroke="#112244" stroke-width="1.5"/>
+  <path d="M54 32 L58 26 L52 30" fill="#334477" stroke="#112244" stroke-width="1.5"/>
+  <path d="M56 28 L60 22 L54 26" fill="#334477" stroke="#112244" stroke-width="1.5"/>
+  <!-- Neck guard with spikes -->
+  <rect x="20" y="26" width="24" height="8" rx="2" fill="#334477" stroke="#112244" stroke-width="2"/>
+  <polygon points="24,26 25,20 26,26" fill="#334477" stroke="#112244" stroke-width="1"/>
+  <polygon points="30,26 31,20 32,26" fill="#334477" stroke="#112244" stroke-width="1"/>
+  <polygon points="38,26 39,20 40,26" fill="#334477" stroke="#112244" stroke-width="1"/>
+  <!-- Black general helmet -->
+  <path d="M12 22 Q12 8 32 6 Q52 8 52 22 L52 28 L12 28Z" fill="#1A1A2A" stroke="#112244" stroke-width="2.5"/>
+  <!-- Visor (full-face, thin slits) -->
+  <rect x="16" y="18" width="32" height="5" rx="1" fill="#0A0A0A" stroke="#112244" stroke-width="1.5"/>
+  <!-- Glowing red eyes (intense) -->
+  <ellipse cx="24" cy="20.5" rx="5" ry="2" fill="#FF0000" opacity="0.9"/>
+  <ellipse cx="40" cy="20.5" rx="5" ry="2" fill="#FF0000" opacity="0.9"/>
+  <!-- Helmet horns (large, curved) -->
+  <path d="M14 16 L4 4 L16 14" fill="#334477" stroke="#112244" stroke-width="2"/>
+  <path d="M14 14 L2 6 L14 12" fill="#2A2A3A" stroke="#112244" stroke-width="1.5"/>
+  <path d="M50 16 L60 4 L48 14" fill="#334477" stroke="#112244" stroke-width="2"/>
+  <path d="M50 14 L62 6 L50 12" fill="#2A2A3A" stroke="#112244" stroke-width="1.5"/>
+  <!-- Crown on helmet -->
+  <path d="M20 10 L24 6 L28 10 L32 4 L36 10 L40 6 L44 10" fill="none" stroke="#FFD820" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Legs (armored) -->
+  <rect x="16" y="58" width="12" height="6" rx="2" fill="#2A2A3A" stroke="#112244" stroke-width="2"/>
+  <rect x="36" y="58" width="12" height="6" rx="2" fill="#2A2A3A" stroke="#112244" stroke-width="2"/>
+</svg>

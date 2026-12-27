@@ -1,0 +1,70 @@
+<!-- bunny_07 はなかんむりうさぎ -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <path d="M76.2 79.2 Q73.2 68.2 76.2 57.2" fill="none" stroke="#7FB877" stroke-width="2" stroke-linecap="round"/>
+  <path d="M76.2 68.2 q-6 -1 -7 -5 q5 -1 7 5 Z" fill="#A7D8A0" stroke="#6FB36A" stroke-width="0.8"/>
+  <circle cx="76.2" cy="51.2" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="80.0" cy="54.0" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="78.5" cy="58.5" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="73.8" cy="58.5" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="72.4" cy="54.0" r="2.5" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="76.2" cy="55.2" r="2.0" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/>
+  <circle cx="45.4" cy="82.7" r="4.1" fill="#FFF4F7" stroke="#5c4b43" stroke-width="1.6"/>
+  <ellipse cx="60" cy="75.8" rx="15.8" ry="17.2" fill="#FFFFFF" stroke="#5c4b43" stroke-width="2"/>
+  <ellipse cx="60" cy="77.9" rx="7.9" ry="9.4" fill="#FFF4F7" opacity="0.9"/>
+  <ellipse cx="52.1" cy="89.9" rx="5.6" ry="4.0" fill="#FFFFFF" stroke="#5c4b43" stroke-width="1.6"/>
+  <ellipse cx="67.9" cy="89.9" rx="5.6" ry="4.0" fill="#FFFFFF" stroke="#5c4b43" stroke-width="1.6"/>
+  <ellipse cx="52.1" cy="89.9" rx="2.0" ry="1.5" fill="#FFC2DA" opacity="0.7"/>
+  <ellipse cx="67.9" cy="89.9" rx="2.0" ry="1.5" fill="#FFC2DA" opacity="0.7"/>
+  <circle cx="60" cy="58.3" r="16.5" fill="#FFFFFF" stroke="#5c4b43" stroke-width="2"/>
+  <ellipse cx="53.1" cy="37.7" rx="5.3" ry="12.7" fill="#FFFFFF" stroke="#5c4b43" stroke-width="1.8" transform="rotate(-12 53.1 37.7)"/>
+  <ellipse cx="53.1" cy="37.7" rx="2.3" ry="8.7" fill="#FFD9EC" transform="rotate(-12 53.1 37.7)"/>
+  <ellipse cx="66.9" cy="37.7" rx="5.3" ry="12.7" fill="#FFFFFF" stroke="#5c4b43" stroke-width="1.8" transform="rotate(12 66.9 37.7)"/>
+  <ellipse cx="66.9" cy="37.7" rx="2.3" ry="8.7" fill="#FFD9EC" transform="rotate(12 66.9 37.7)"/>
+  <ellipse cx="53.1" cy="59.0" rx="3.3" ry="4.2" fill="#7A5A9E" stroke="#5c4b43" stroke-width="0.5"/>
+  <circle cx="54.2" cy="57.5" r="1.2" fill="#fff"/>
+  <circle cx="51.8" cy="60.6" r="0.7" fill="#fff"/>
+  <ellipse cx="66.9" cy="59.0" rx="3.3" ry="4.2" fill="#7A5A9E" stroke="#5c4b43" stroke-width="0.5"/>
+  <circle cx="68.1" cy="57.5" r="1.2" fill="#fff"/>
+  <circle cx="65.6" cy="60.6" r="0.7" fill="#fff"/>
+  <path d="M58.0 66.6 L62.0 66.6 L60.0 68.6 Z" fill="#FF9FC4" stroke="#E86FA0" stroke-width="1" stroke-linejoin="round"/>
+  <path d="M60.0 68.6 L60.0 70.0 M60.0 70.0 q-2.4 2.3 -4.2 0 M60.0 70.0 q2.4 2.3 4.2 0" fill="none" stroke="#5c4b43" stroke-width="1.2" stroke-linecap="round"/>
+  <circle cx="48.1" cy="66.6" r="3.0" fill="#FF9FBE" opacity="0.5"/>
+  <circle cx="71.9" cy="66.6" r="3.0" fill="#FF9FBE" opacity="0.5"/>
+  <circle cx="44.0" cy="48.8" r="1.9" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="46.8" cy="50.9" r="1.9" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="45.8" cy="54.2" r="1.9" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="42.2" cy="54.2" r="1.9" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="41.1" cy="50.9" r="1.9" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="44.0" cy="51.8" r="1.5" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/>
+  <circle cx="50.1" cy="39.8" r="2.2" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="53.5" cy="42.3" r="2.2" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="52.2" cy="46.3" r="2.2" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="48.0" cy="46.3" r="2.2" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="46.7" cy="42.3" r="2.2" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="50.1" cy="43.4" r="1.8" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/>
+  <circle cx="60.0" cy="36.2" r="2.5" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="63.8" cy="38.9" r="2.5" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="62.4" cy="43.4" r="2.5" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="57.6" cy="43.4" r="2.5" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="56.2" cy="38.9" r="2.5" fill="#FFC2DA" stroke="#E48AB0" stroke-width="1"/>
+  <circle cx="60.0" cy="40.2" r="2.0" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/>
+  <circle cx="69.9" cy="39.8" r="2.2" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="73.3" cy="42.3" r="2.2" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="72.0" cy="46.3" r="2.2" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="67.8" cy="46.3" r="2.2" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="66.5" cy="42.3" r="2.2" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="69.9" cy="43.4" r="1.8" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/>
+  <circle cx="76.0" cy="48.8" r="1.9" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="78.9" cy="50.9" r="1.9" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="77.8" cy="54.2" r="1.9" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="74.2" cy="54.2" r="1.9" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="73.2" cy="50.9" r="1.9" fill="#FFF3B3" stroke="#F2C84B" stroke-width="1"/>
+  <circle cx="76.0" cy="51.8" r="1.5" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/><circle cx="60.0" cy="76.3" r="3.0" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="64.6" cy="79.6" r="3.0" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="62.8" cy="85.0" r="3.0" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="57.2" cy="85.0" r="3.0" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="55.4" cy="79.6" r="3.0" fill="#E0D0F5" stroke="#C2A8E0" stroke-width="1"/>
+  <circle cx="60.0" cy="81.1" r="2.4" fill="#FFE98A" stroke="#E8C24A" stroke-width="1"/>
+  <path d="M60.0 5.0 L61.0 7.0 L63.0 8.0 L61.0 9.0 L60.0 11.0 L59.0 9.0 L57.0 8.0 L59.0 7.0 Z" fill="#FFF3B3"/>
+  <path d="M18.0 51.4 L18.8 53.2 L20.6 54.0 L18.8 54.8 L18.0 56.6 L17.2 54.8 L15.4 54.0 L17.2 53.2 Z" fill="#FFC2DA"/>
+</svg>
